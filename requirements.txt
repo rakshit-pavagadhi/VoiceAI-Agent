@@ -1,0 +1,8 @@
+streamlit
+openai-whisper
+python-dotenv
+groq
+librosa
+soundfile
+streamlit-mic-recorder
+pyttsx3
