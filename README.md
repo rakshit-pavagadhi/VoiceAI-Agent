@@ -93,5 +93,3 @@ streamlit run app.py
 ```
 
 ---
-
-Built with ❤️ by Antigravity Agent • Designed for High-Performance Local Interaction.
